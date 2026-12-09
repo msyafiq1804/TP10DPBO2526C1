@@ -1,0 +1,248 @@
+/* =========================================
+   1. Variabel Warna & Reset Dasar
+   ========================================= */
+:root {
+    --primary: #3e2723;
+    --primary-hover: #5d4037;
+    --accent: #6d4c41;
+    --bg-body: #f4f6f9;
+    --bg-surface: #ffffff;
+    --bg-table-head: #efebe9;
+    --text-main: #222222;
+    --text-muted: #6b7280;
+    --border-color: #e0e0e0;
+    --warning: #f59e0b;
+    --warning-hover: #d97706;
+    --danger: #dc2626;
+    --danger-hover: #b91c1c;
+    --secondary: #9ca3af;
+    --secondary-hover: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+/* =========================================
+   2. Navbar (Brand Pojok Kiri & Menu Kanan)
+   ========================================= */
+.navbar {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 14px 0;
+    margin-bottom: 32px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.nav-inner {
+    width: 100%;
+    padding: 0 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+nav {
+    display: flex;
+    gap: 8px;
+}
+
+nav a {
+    color: #d7ccc8;
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--primary-hover);
+    color: #ffffff;
+}
+
+/* =========================================
+   3. Layout Container & Card
+   ========================================= */
+.container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+}
+
+.card {
+    background-color: var(--bg-surface);
+    border-radius: 10px;
+    padding: 24px 28px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.form-card {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* =========================================
+   4. Tabel Data
+   ========================================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+th {
+    background-color: var(--bg-table-head);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+tbody tr:hover {
+    background-color: #faf8f7;
+}
+
+.empty {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 24px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* =========================================
+   5. Tombol (Buttons)
+   ========================================= */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-edit {
+    background-color: var(--warning);
+    color: #ffffff;
+}
+
+.btn-edit:hover {
+    background-color: var(--warning-hover);
+}
+
+.btn-delete {
+    background-color: var(--danger);
+    color: #ffffff;
+}
+
+.btn-delete:hover {
+    background-color: var(--danger-hover);
+}
+
+.btn-secondary {
+    background-color: var(--secondary);
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-hover);
+}
+
+/* =========================================
+   6. Formulir (Forms)
+   ========================================= */
+.form-card h2 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(109, 76, 65, 0.15);
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}

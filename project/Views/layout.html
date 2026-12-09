@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} - Kafe Nusantara</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="brand">Kafe Nusantara</div>
+            <nav>
+                <a href="index.php?entity=kategori" class="{{active_kategori}}">Kategori</a>
+                <a href="index.php?entity=menu" class="{{active_menu}}">Menu</a>
+                <a href="index.php?entity=pelanggan" class="{{active_pelanggan}}">Pelanggan</a>
+                <a href="index.php?entity=pesanan" class="{{active_pesanan}}">Pesanan</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        {{content}}
+    </main>
+</body>
+</html>
