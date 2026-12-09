@@ -142,3 +142,11 @@ Seluruh permintaan HTTP masuk melalui satu pintu, yaitu `project/index.php`:
 * **Manajemen Menu (`?entity=menu`):** CRUD daftar menu makanan/minuman beserta pemilihan kategori (relasi ke `kategori`) dan format harga Rupiah.
 * **Manajemen Pelanggan (`?entity=pelanggan`):** CRUD data pelanggan kafe (nama pelanggan dan nomor HP).
 * **Manajemen Pesanan (`?entity=pesanan`):** CRUD transaksi pesanan yang menghubungkan pelanggan dan menu (relasi ke `pelanggan` dan `menu`), dilengkapi input jumlah porsi, tanggal pesan, serta perhitungan **Total Harga** otomatis (`jumlah × harga`).
+
+
+### Dokumentasi
+
+
+
+https://github.com/user-attachments/assets/8237fa55-4224-46b8-9440-60bc52da8a37
+
